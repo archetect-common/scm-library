@@ -1,0 +1,14 @@
+---
+description: "SCM — source-control prompts, init, and optional publish"
+summary: >
+  Self-contained SCM library. Prompts for provider, owner, visibility,
+  and default branch; optionally prompts for a repo name in standalone
+  mode; runs `git init` + initial commit against the rendered project;
+  optionally creates the remote and pushes (GitHub today, GitLab later).
+  Detects pre-existing `.git`/`.jj` repos and skips with a warning.
+  Returns an `scm` table on the context for parents to consume.
+authors: ["Jimmie Fulton <jimmie.fulton@gmail.com>"]
+tags: ["library", "scm", "git", "github", "prompts"]
+
+requires:
+  archetect: "3.0.0"
