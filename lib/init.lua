@@ -78,7 +78,7 @@ end
 -- already there.
 local function print_manual_instructions(scm, in_place)
 	output.print("")
-	log.info("To publish manually:")
+	output.print("To publish manually:")
 	output.print("")
 	if not in_place then
 		output.print("cd " .. scm.repo_name)
@@ -110,7 +110,7 @@ local function publish(repo, scm, in_place)
 				repo:push("origin", scm.default_branch)
 			end)
 			if push_ok then
-				log.info(
+				output.print(
 					(result.created and "Created and published to " or "Published to ")
 						.. "https://github.com/"
 						.. scm.slug
